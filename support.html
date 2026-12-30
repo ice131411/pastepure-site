@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support &amp; FAQ — PastePure for Mac</title>
+  <link rel="icon" type="image/svg+xml" href="logo.svg" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <style>
+    :root { --bg: #090e17; --card: #0f172a; --border: rgba(148,163,184,0.16); --text: #f8fafc; --muted: #94a3b8; --accent: #38bdf8; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
+    .nav { max-width: 820px; margin: 0 auto; padding: 24px 20px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--border); }
+    .brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-weight: 700; font-size: 17px; }
+    .nav a.back { color: var(--accent); text-decoration: none; font-size: 14px; font-weight: 500; }
+    main { max-width: 820px; margin: 40px auto 80px; padding: 0 20px; }
+    h1 { font-size: 32px; margin-bottom: 10px; }
+    .lead { color: var(--muted); font-size: 16px; margin-bottom: 32px; }
+    section { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 24px; margin-bottom: 20px; }
+    h2 { font-size: 18px; margin-bottom: 10px; color: #e2e8f0; }
+    p, li { color: #cbd5e1; font-size: 15px; }
+    ul { padding-left: 20px; margin-top: 8px; }
+    li { margin-bottom: 8px; }
+    a { color: var(--accent); }
+    .email-btn { display: inline-block; margin-top: 12px; background: #0ea5e9; color: #082f49; font-weight: 700; padding: 10px 18px; border-radius: 8px; text-decoration: none; font-size: 14px; }
+    footer { text-align: center; color: var(--muted); font-size: 13px; padding: 24px; border-top: 1px solid var(--border); }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <a class="brand" href="index.html"><img src="logo.svg" width="28" height="28" alt="PastePure Logo" />PastePure</a>
+    <a class="back" href="index.html">← Back to Home</a>
+  </nav>
+  <main>
+    <h1>Support &amp; FAQ</h1>
+    <p class="lead">Need help with PastePure, Accessibility permissions, or your license? We usually reply within 24 hours.</p>
+
+    <section>
+      <h2>Direct Email Support</h2>
+      <p>Include your macOS version and a brief description of what you observed:</p>
+      <a class="email-btn" href="mailto:liice131411@gmail.com?subject=PastePure%20Support">Email liice131411@gmail.com</a>
+    </section>
+
+    <section>
+      <h2>Frequently Asked Questions</h2>
+      <ul>
+        <li><strong>How do I open PastePure?</strong> Press <code>Option + V</code> anywhere or click the PastePure icon in your macOS menu bar. Press <code>Esc</code> to dismiss.</li>
+        <li><strong>Why does auto-paste ask for Accessibility permission?</strong> macOS requires Accessibility permission to simulate <code>Cmd + V</code> into your previous active app. Without it, clicking an item still copies it to your clipboard immediately.</li>
+        <li><strong>Does OCR work offline?</strong> Yes. PastePure uses Apple's built-in <code>Vision</code> framework to recognize text in copied images 100% locally across 8 languages.</li>
+        <li><strong>Does PastePure record passwords from 1Password or Keychain?</strong> No. It automatically skips concealed, transient, and auto-generated pasteboard entries.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>14-Day Refund Policy</h2>
+      <p><strong>Direct (Gumroad) purchases:</strong> Email <a href="mailto:liice131411@gmail.com">liice131411@gmail.com</a> within 14 days with your order receipt for a full, no-questions-asked refund.</p>
+      <p style="margin-top:8px;"><strong>Mac App Store purchases:</strong> Manage refunds directly through <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>.</p>
+    </section>
+  </main>
+  <footer>© 2026 PastePure. All rights reserved. · <a href="privacy.html">Privacy Policy</a></footer>
+</body>
+</html>
